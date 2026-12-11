@@ -1,0 +1,27 @@
+{
+  "train_rows": 3241272,
+  "test_rows": 979632,
+  "train_searches": 95040,
+  "test_searches": 29368,
+  "train_items": 2549855,
+  "test_items": 875823,
+  "item_overlap": 88236,
+  "train_days": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "test_days": [
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "train_duplicate_pairs": 0,
+  "test_duplicate_pairs": 0,
+  "baseline_day4": 0.263563616,
+  "source": "eda_report.md, experiments.csv, submissions metadata"
+}

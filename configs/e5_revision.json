@@ -1,0 +1,11 @@
+{
+  "repo": "intfloat/multilingual-e5-small",
+  "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+  "files": {
+    "config.json": 655,
+    "model.safetensors": 470641600,
+    "special_tokens_map.json": 167,
+    "tokenizer.json": 17082730,
+    "tokenizer_config.json": 443
+  }
+}

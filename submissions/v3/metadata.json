@@ -1,0 +1,74 @@
+{
+  "version": "v3",
+  "status": "accepted_final_solution",
+  "stepik": {
+    "submission_id": 1857663417,
+    "ndcg_at_10": 0.29549824,
+    "evaluated_searches": 10466,
+    "score": 1,
+    "max_score": 1,
+    "attempt": 3,
+    "attempts_used": 3,
+    "attempts_limit": 7
+  },
+  "ensemble": {
+    "method": "within_search_percentile_rank",
+    "weights": {
+      "D_tuned": 0.5,
+      "E6.2": 0.5
+    },
+    "score_dtype": "float64"
+  },
+  "models": {
+    "D_tuned": {
+      "features": 109,
+      "iterations": 65,
+      "prediction_path": "outputs/D_tuned_predictions.parquet"
+    },
+    "E6.2": {
+      "type": "CatBoostRanker QuerySoftMax",
+      "features": 118,
+      "iterations": 180,
+      "depth": 6,
+      "train_days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "model_path": "outputs/deterministic_run1/E6.2.cbm",
+      "prediction_path": "outputs/deterministic_run1/E6.2_predictions.parquet"
+    }
+  },
+  "semantic": {
+    "model": "intfloat/multilingual-e5-small",
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "pipeline_id": "e5_c515711ecdf9b442",
+    "unique_queries": 44187,
+    "unique_titles": 2134519,
+    "batch_size": 256,
+    "cache_root": "cache/embeddings/e5_c515711ecdf9b442",
+    "feature_root": "cache/semantic/e5_c515711ecdf9b442"
+  },
+  "artifact_root_external": null,
+  "artifacts": {
+    "submission_csv": "outputs/deterministic_run1/submission.csv",
+    "packed_top10": "outputs/deterministic_run1/submission-top10.txt",
+    "second_run": "outputs/deterministic_run2"
+  },
+  "sha256": {
+    "submission.csv": "5ed831b2cb85808eb239864bd2ce1dabf97194fbde630a344d30657f067f69cb",
+    "submission-top10.txt": "6769cf1fec40ceb3ce38764596336542977d2c4ca2c0422880b744f00f7a8311",
+    "E6.2_predictions.parquet": "526ca3fc44594d3732f587041cdefd39059da2d857c2b6373c66f0bbcf3bc180",
+    "D_tuned_predictions.parquet": "c82ee12561e96cf57450ab0d56640144ddeae695169b9b3c3db7741d9ca7fc3e"
+  },
+  "comparison": {
+    "v1_ndcg_at_10": 0.2929042,
+    "v2_ndcg_at_10": 0.29549824,
+    "same_stepik_score_as_v2": true,
+    "byte_identical_submission_to_v2": true
+  },
+  "reproducibility_report": "reports/v3_reproducibility.json",
+  "historical_stepik_results": "reports/stepik.csv"
+}

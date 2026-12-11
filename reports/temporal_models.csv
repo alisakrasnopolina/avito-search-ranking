@@ -1,0 +1,13 @@
+model,slice,ndcg_at_10
+D_tuned,day 2,0.306540382
+D_tuned,day 3,0.291863316
+D_tuned,day 4,0.299088253
+D_tuned,stress 0→4,0.288734147
+CB_rank,day 2,0.303190928
+CB_rank,day 3,0.29484134
+CB_rank,day 4,0.29595144
+CB_rank,stress 0→4,0.295370305
+E6.2,day 4,0.300495394
+E6.2,day 2,0.305413289
+E6.2,day 3,0.29718087
+E6.2,stress 0→4,0.297490213

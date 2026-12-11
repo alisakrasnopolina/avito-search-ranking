@@ -1,0 +1,7 @@
+experiment,n_features,ndcg_at_10,best_iteration,training_seconds
+E5.1_CB_fullD,109,0.297571045,115,37.54
+E5.2_price,124,0.296088841,116,4.19
+E5.3_history,117,0.296296153,83,3.41
+E5.4_target,129,0.293833875,72,3.46
+E5.4_open,119,0.295115028,79,3.45
+E5.4_contact,119,0.296592505,96,3.79

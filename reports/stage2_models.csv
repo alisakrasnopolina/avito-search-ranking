@@ -1,0 +1,5 @@
+experiment,model_name,train_days,valid_day,n_features,ndcg_at_10,best_iteration,training_seconds
+E0,pctr,—,4,1,0.263563616,0,0.0
+E1,LightGBM LambdaRank,0-3,4,15,0.265071994,14,1.15
+E2,LightGBM LambdaRank,0-3,4,70,0.260813927,39,2.84
+E3,LightGBM LambdaRank,0-3,4,84,0.2792858,78,4.96

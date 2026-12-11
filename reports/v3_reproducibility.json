@@ -1,0 +1,42 @@
+{
+  "version": "v3",
+  "pipeline_id": "e5_c515711ecdf9b442",
+  "scope": "Two independent runs on one GPU/CPU machine and one software environment; not a cross-platform guarantee.",
+  "source": "User-reported row-level comparison and read-only SHA-256 checks of saved artifacts.",
+  "checks": {
+    "text_id_order_exact": true,
+    "query_mapping_sha256": "646222ffa94b9d6f61b4008501f139bbae177b81bb01cfb6fbd1a35bd8ecbf6b",
+    "passage_mapping_sha256": "5a0a84ee812126bc17194040c32ffd9739c2a033138349ccf2ed1e5e45bfc5fe",
+    "embeddings_byte_identical": true,
+    "query_embeddings_sha256": "4bd0a35f17ed62e89c95b804b8f280b532f319059dae9c714d3c95dd09251fd1",
+    "passage_embeddings_sha256": "1cf95bd77796e77fc66e9767656aaaf3834fb1f91a589108d5c464450960b953",
+    "semantic_feature_count": 9,
+    "semantic_rows_compared": 4220904,
+    "semantic_features_exact": true,
+    "catboost_predictions_compared": 979632,
+    "catboost_predictions_exact": true,
+    "catboost_predictions_sha256": "526ca3fc44594d3732f587041cdefd39059da2d857c2b6373c66f0bbcf3bc180",
+    "submission_csv_byte_identical": true,
+    "submission_csv_sha256": "5ed831b2cb85808eb239864bd2ce1dabf97194fbde630a344d30657f067f69cb",
+    "packed_top10_byte_identical": true,
+    "packed_top10_sha256": "6769cf1fec40ceb3ce38764596336542977d2c4ca2c0422880b744f00f7a8311",
+    "v2_submission_csv_sha256_equal": true,
+    "v2_packed_top10_sha256_equal": true
+  },
+  "environment": {
+    "torch": "2.10.0+cu128",
+    "cuda_runtime": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5060 Ti",
+    "batch_size": 256,
+    "cublas_workspace_config": ":4096:8",
+    "embedding_dtype": "float16",
+    "embedding_dimension": 384,
+    "embedding_seconds": [
+      182.07,
+      170.03
+    ],
+    "embedding_cache_bytes": 1673246208
+  },
+  "diagnosis": "Unstable ordering of unique texts changed text_id mapping; automatic benchmark batch selection changed batch composition and dynamic padding.",
+  "fix": "Sort normalized texts before text_id assignment (empty string first), fix batch_size=256, enable deterministic PyTorch/CUDA settings, and namespace and validate caches using revision/configuration/mapping hashes."
+}

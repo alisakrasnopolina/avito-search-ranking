@@ -1,0 +1,14 @@
+experiment,family,phase,n_features,ndcg_at_10,best_iteration,training_seconds
+E4,LightGBM lambdarank,ablation,29,0.278311067,57,2.54
+E5,LightGBM lambdarank,ablation,83,0.289810482,54,3.3
+E6,LightGBM lambdarank,ablation,82,0.292419747,117,4.61
+E7,LightGBM lambdarank,ablation,84,0.286556947,100,5.34
+E8,LightGBM lambdarank,ablation,46,0.277083159,35,2.49
+E9_sparse_history,LightGBM lambdarank,ablation,71,0.272826661,69,4.14
+E10_no_history,LightGBM lambdarank,ablation,58,0.265904401,89,4.32
+T19,LightGBM lambdarank,search,82,0.294835425,92,2.85
+XENDCG,LightGBM rank_xendcg,alternative,82,0.295833003,142,4.56
+LGB_multiclass_pos,LightGBM multiclass,pointwise,82,0.295013472,107,12.41
+LGB_binary_pos,LightGBM binary,pointwise,82,0.295431436,224,6.83
+D_tuned,LightGBM lambdarank,text,109,0.299088253,65,3.18
+CB_rank,CatBoost rank,catboost,82,0.29595144,77,28.62

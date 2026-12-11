@@ -1,0 +1,13 @@
+feature,train_missing,test_missing
+pctr,0,0
+price,0,0
+category,0,0
+location_id,0,0
+query,46,0
+title,17,10
+user_views_7d,33,0
+user_item_hours_since_view,3225636,976233
+user_logcat_view_share_7d,836020,222989
+user_logcat_hours_since_view,1243611,380898
+user_logcat_median_view_price_7d,1250611,382656
+price_vs_user_logcat_median_7d,1271845,387829
